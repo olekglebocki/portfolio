@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Olek Głębocki zdjęcia</title>
+  <meta name="description" content="Portfolio fotograficzne - koncerty, imprezy, sesje studyjne.">
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="logo">Fortrety · Olek Głębocki</div>
+    <div class="nav-links">
+      <a href="#portfolio" class="nav-link active">Portfolio</a>
+      <a href="#about" class="nav-link">O mnie</a>
+      <a href="#contact" class="nav-link">Kontakt</a>
+    </div>
+  </nav>
+
+  <section class="hero" id="hero">
+    <div class="hero-slide active"><img src="zdjecia/hero-1.jpg" alt=""></div>
+    <div class="hero-slide"><img src="zdjecia/hero-2.jpg" alt=""></div>
+    <div class="hero-slide"><img src="zdjecia/hero-3.jpg" alt=""></div>
+    <div class="hero-slide"><img src="zdjecia/hero-4.jpg" alt=""></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1 class="hero-title">Kadr, <em>błysk</em>, opowieść.</h1>
+    </div>
+    <div class="hero-dots" id="hero-dots"></div>
+  </section>
+
+  <div class="marquee">
+    <div class="marquee-track">
+      <span class="marquee-item">Ludzie</span><span class="marquee-dot">●</span>
+      <span class="marquee-item">Chwile</span><span class="marquee-dot">●</span>
+      <span class="marquee-item">Emocje</span><span class="marquee-dot">●</span>
+      <span class="marquee-item">Sekundy</span><span class="marquee-dot">●</span>
+      <span class="marquee-item">Ludzie</span><span class="marquee-dot">●</span>
+      <span class="marquee-item">Chwile</span><span class="marquee-dot">●</span>
+      <span class="marquee-item">Emocje</span><span class="marquee-dot">●</span>
+      <span class="marquee-item">Sekundy</span><span class="marquee-dot">●</span>
+    </div>
+  </div>
+
+  <section id="portfolio">
+    <div class="section-label">— Portfolio</div>
+    <h2 class="section-title">Wybrane <em>projekty</em></h2>
+
+    <div class="cat-tabs">
+      <button class="cat-tab active" data-cat="all">Wszystkie</button>
+      <button class="cat-tab" data-cat="koncerty">Koncerty</button>
+      <button class="cat-tab" data-cat="imprezy">Imprezy</button>
+      <button class="cat-tab" data-cat="studio">Studio | Projekt Ciało</button>
+    </div>
+
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="about-img">
+      <img src="zdjecia/portret.jpg" alt="Portret">
+    </div>
+    <div class="about-text">
+      <div class="section-label" style="padding: 0 0 16px;">— O mnie</div>
+      <h2>Cześć jestem <em> Olek</em>.</h2>
+      <p>W fotografii szukam ludzi i ich prawdziwych emocji. Działam na dwóch frontach. Z jednej strony zamknięte studio, gdzie kontroluję każdy detal. Z drugiej -  koncerty i eventy, gdzie liczy się tylko złapanie tego jednego, idealnego momentu.</p>
+      <p>Jestem laureatem wyróżnienia w ogólnopolskim konkursie „Portret 2022” oraz członkiem Krakowskiej Studenckiej Agencji Fotograficznej KSAF AGH.</p>
+      <p>Do zobaczenia przed obiektywem!
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div>
+      <div class="section-label" style="padding: 0 0 16px;">— Kontakt</div>
+      <h2>Zapraszam do kontaktu. </h2>
+      <p class="contact-sub">Sesje, koncerty, eventy.</p>
+      <div class="contact-info">
+        <span class="contact-info-label">E-mail</span>
+       olek.glebocki@gmail.com
+        <span class="contact-info-label">Telefon</span>
+        +48 502 677 819
+        <span class="contact-info-label">Instagram</span>
+        @olekglebocki
+      </div>
+    </div>
+    <form class="form" id="contact-form" action="https://formspree.io/f/mqejdezg" method="POST">
+  <input type="text" name="name" placeholder="Imię i nazwisko" required>
+  <input type="email" name="email" placeholder="E-mail" required>
+  <input type="text" name="subject" placeholder="Temat (np. sesja portretowa)">
+  <textarea name="message" placeholder="Opisz krótko, co masz na myśli" required></textarea>
+  <button type="submit">Wyślij wiadomość</button>
+</form>
+  </section>
+
+  <footer class="footer">© 2026 Fortrety Olek Głębocki · Wszelkie prawa zastrzeżone</footer>
+
+  <div class="lb" id="lb">
+    <button class="lb-btn lb-close" id="lb-close" aria-label="Zamknij">✕</button>
+    <button class="lb-btn lb-prev" id="lb-prev" aria-label="Poprzednie">‹</button>
+    <img id="lb-img" alt="">
+    <button class="lb-btn lb-next" id="lb-next" aria-label="Następne">›</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
